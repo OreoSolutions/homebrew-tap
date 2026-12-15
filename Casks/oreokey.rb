@@ -1,6 +1,6 @@
 cask "oreokey" do
-  version "0.10.1"
-  sha256 "393d7a3e5d24933c6bcd3778223d9e826a9ab3d8c97a1ea11c74e79116cf16f4"
+  version "0.10.2"
+  sha256 "9536d0295039903f33426d4f7678bc360424535fbe097595ad2bca1a867feb01"
 
   url "https://github.com/OreoSolutions/oreokey/releases/download/v#{version}/OreoKey.dmg"
   name "OreoKey"
